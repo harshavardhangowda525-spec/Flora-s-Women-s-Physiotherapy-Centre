@@ -22,7 +22,7 @@ export function Hero() {
               preload
               fetchPriority="high"
               quality={80}
-              sizes="(max-width: 1023px) 230vw, 110vw"
+              sizes="(max-width: 1023px) 140vw, 110vw"
               placeholder="blur"
               className="hero-image object-cover object-[49%_35%] lg:object-[49%_0%]"
             />

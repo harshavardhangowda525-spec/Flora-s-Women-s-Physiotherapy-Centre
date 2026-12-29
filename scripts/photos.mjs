@@ -19,7 +19,10 @@ for (const page of pages) {
 // Gallery photographs are rendered in the browser as well, so every photograph gets every size.
 const widths = [...new Set([...wanted].map((url) => Number(url.match(/-(\d+)\.webp$/)[1])))];
 const media = path.join(out, "_next/static/media");
-const originals = (await readdir(media)).filter((file) => file.endsWith(".jpg"));
+// The social image is served as it is, from its own address.
+const originals = (await readdir(media)).filter(
+  (file) => file.endsWith(".jpg") && !file.startsWith("opengraph-image"),
+);
 if (!widths.length || !originals.length) throw new Error("No photographs found in the build");
 
 await Promise.all(
