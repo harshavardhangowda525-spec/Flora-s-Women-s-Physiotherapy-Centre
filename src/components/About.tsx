@@ -19,7 +19,7 @@ export function About() {
               <div data-parallax="7" className="h-full">
                 <Image
                   src={about}
-                  alt="A smiling physiotherapist standing behind a seated woman, supporting her shoulders"
+                  alt="A smiling mother lying beside her newborn, their fingers touching"
                   placeholder="blur"
                   quality={70}
                   sizes="(max-width: 767px) 92vw, 46vw"

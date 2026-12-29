@@ -10,11 +10,11 @@ export function Enquiry() {
         <div data-parallax="6" className="h-full">
           <Image
             src={enquire}
-            alt="A woman resting in a woven lounge chair by a tall curtain"
+            alt="A woman enjoying a cup of tea among her plants"
             placeholder="blur"
             quality={80}
             sizes="(max-width: 1023px) 160vw, 100vw"
-            className="h-full w-full object-cover object-[62%_40%] lg:object-[0%_40%]"
+            className="h-full w-full object-cover object-[64%_30%] lg:object-[100%_30%]"
           />
         </div>
       </div>

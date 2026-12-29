@@ -85,13 +85,13 @@ export function Services() {
                 placeholder="blur"
                 quality={70}
                 sizes="92vw"
-                className="h-full w-full object-cover"
+                className="h-full w-full object-cover object-[50%_8%]"
               />
             </div>
           </div>
           <Copy
             service={mobility}
-            className="mt-6 md:glass md:absolute md:bottom-8 md:left-8 md:mt-0 md:max-w-md md:rounded-[1.75rem] md:p-8"
+            className="mt-6 md:glass md:absolute md:right-8 md:bottom-8 md:mt-0 md:max-w-md md:rounded-[1.75rem] md:p-8"
           />
         </article>
       </div>

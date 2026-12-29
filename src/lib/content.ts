@@ -13,7 +13,6 @@ import roomMirror from "@/photos/room-mirror.jpg";
 import roomConsole from "@/photos/room-console.jpg";
 import roomFlowers from "@/photos/room-flowers.jpg";
 import roomShelves from "@/photos/room-shelves.jpg";
-import table from "@/photos/table.jpg";
 import hands from "@/photos/hands.jpg";
 
 export type Service = {
@@ -36,7 +35,7 @@ export const services: Service[] = [
     description:
       "Gentle movement and hands-on support for a body that is changing week by week.",
     image: prenatal,
-    alt: "A pregnant woman in an ivory knit dress resting her hands on her bump",
+    alt: "A pregnant woman in a green and gold sari, looking down at her bump",
     confirmed: false,
   },
   {
@@ -54,7 +53,7 @@ export const services: Service[] = [
     description:
       "Unhurried, private conversations about the things many women are told to simply live with.",
     image: pelvic,
-    alt: "A physiotherapist resting her hands at the hip of a woman lying on a treatment table",
+    alt: "A woman in a yellow sari sitting with her hands clasped in warm light",
     confirmed: false,
   },
   {
@@ -63,7 +62,7 @@ export const services: Service[] = [
     description:
       "Looking at where it hurts, and at the days, desks and habits around it.",
     image: pain,
-    alt: "A physiotherapist placing her hands on a woman’s neck and shoulder",
+    alt: "A woman sitting on the floor, bent over her phone beside an open laptop",
     confirmed: false,
   },
   {
@@ -72,7 +71,7 @@ export const services: Service[] = [
     description:
       "Guided work on reach, balance and ease, so everyday movement feels like yours again.",
     image: mobility,
-    alt: "A physiotherapist guiding a seated woman’s arm up into a long stretch",
+    alt: "A woman in a red sari standing beside a still lake, seen from behind",
     confirmed: false,
   },
 ];
@@ -82,34 +81,33 @@ export const journey = [
     title: "We listen first",
     body: "Your first visit begins with a conversation. What you feel, what you have already tried, and what you would like to get back to.",
     image: listen,
-    alt: "A physiotherapist and a woman smiling at each other as they talk",
+    alt: "Hands writing in an open notebook",
   },
   {
     title: "We look at how you move",
     body: "An assessment of posture, strength and movement, explained in plain language as it happens. You can pause or stop at any point.",
     image: assess,
-    alt: "A physiotherapist kneeling to observe a woman’s standing posture beside a bright window",
+    alt: "A woman sitting cross-legged on a mat in a bright studio, her hand resting on her knee",
   },
   {
     title: "We build your plan",
     body: "Hands-on care and guided exercise, chosen for your body and your stage of life. Nothing off a shelf.",
     image: treat,
-    alt: "A physiotherapist supporting the leg of a woman lying on a treatment table",
+    alt: "Two hands pressing into an exercise mat",
   },
   {
     title: "You carry it with you",
     body: "Simple things to practise at home, and a plan that is reviewed and adjusted as you change.",
     image: carryOn,
-    alt: "A woman stretching sideways with one arm overhead while a physiotherapist supports her back",
+    alt: "A woman drawing back the curtains to let in the morning light",
   },
 ];
 
 export const gallery = [
   { image: roomChair, alt: "A woven lounge chair in a pale room with open shelves", size: "h-full" },
   { image: roomMirror, alt: "A pebble-shaped mirror above an oak console", size: "h-[78%] self-end" },
-  { image: hands, alt: "Two hands resting lightly on an outstretched arm", size: "h-[62%] self-start" },
+  { image: hands, alt: "A cup of tea being passed from one hand to another", size: "h-[62%] self-start" },
   { image: roomFlowers, alt: "White gladioli in a glass vase on a round table", size: "h-[88%] self-end" },
   { image: roomConsole, alt: "An oak console with a lamp, ceramics and dried protea", size: "h-[70%] self-center" },
   { image: roomShelves, alt: "Textured plaster artwork beneath floating shelves", size: "h-full" },
-  { image: table, alt: "A hand smoothing the surface of a cream treatment table", size: "h-[66%] self-end" },
 ];

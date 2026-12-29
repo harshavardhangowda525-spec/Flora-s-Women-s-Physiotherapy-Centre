@@ -181,3 +181,8 @@
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
 }
+
+/* The hero wall dissolves into the page beneath the headline. */
+@media (min-width: 64rem) {
+  .hero-photo { mask-image: linear-gradient(to right, #000 58%, rgb(0 0 0 / 0.8) 67%, rgb(0 0 0 / 0.32) 77%, rgb(0 0 0 / 0.08) 88%, transparent); }
+}

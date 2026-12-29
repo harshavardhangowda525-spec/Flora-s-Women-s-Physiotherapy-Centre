@@ -9,11 +9,11 @@ export function Welcome() {
         <div data-parallax="6" className="h-full">
           <Image
             src={welcome}
-            alt="Three women laughing together on a sofa"
+            alt="Two women in saris laughing together"
             placeholder="blur"
             quality={80}
             sizes="(max-width: 767px) 180vw, 100vw"
-            className="h-full w-full object-cover object-[45%_30%]"
+            className="h-full w-full object-cover object-[42%_30%]"
           />
         </div>
         <div className="absolute inset-0 bg-linear-to-t from-sage-deep/90 via-sage-deep/20 via-45% to-transparent to-60%" />

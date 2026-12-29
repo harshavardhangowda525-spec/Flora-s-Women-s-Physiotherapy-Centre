@@ -45,10 +45,10 @@ export const links = {
 export const whatsappGreeting =
   "Hello, I found your website and would like to ask about an appointment.";
 
-const vercelUrl = process.env.VERCEL_PROJECT_PRODUCTION_URL;
+/** The public address. Change it here when the clinic's own domain is connected. */
 export const siteUrl =
   process.env.NEXT_PUBLIC_SITE_URL ??
-  (vercelUrl ? `https://${vercelUrl}` : "http://localhost:3000");
+  "https://floras-physiotherapy.infinitywebandapps.workers.dev";
 
 export const navigation = [
   { id: "about", label: "About" },

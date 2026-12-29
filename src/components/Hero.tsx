@@ -6,29 +6,29 @@ import { Magnetic } from "./Magnetic";
 const lines = ["Empowering Women", "Through Every", "Stage of Life"];
 
 /**
- * On wide screens the headline sits on the empty wall, resting along the
- * outstretched arms. On phones the photograph stands above the words.
+ * On wide screens the woman sits to the left and the wall behind her fades into
+ * the page, which leaves the right side to the headline. On phones the photograph stands above the words.
  */
 export function Hero() {
   return (
     <section id="top" data-hero className="relative bg-ivory lg:h-svh lg:min-h-[42rem]">
       <div data-hero-frame className="relative h-[60svh] min-h-96 overflow-hidden lg:absolute lg:inset-0 lg:h-auto">
         <div className="hero-frame absolute inset-0 overflow-hidden">
-          <div data-hero-image className="absolute inset-0 lg:-left-[9%]">
+          <div data-hero-image className="hero-photo absolute inset-0 lg:right-[26%] lg:-left-[36%] xl:right-[19%] xl:-left-[29%]">
             <Image
               src={hero}
-              alt="A physiotherapist guiding a woman’s outstretched arm in a calm, sunlit room"
+              alt="A woman sitting cross-legged on a yoga mat at home, hands resting on her knees"
               fill
               preload
               fetchPriority="high"
               quality={80}
-              sizes="(max-width: 1023px) 130vw, 100vw"
+              sizes="(max-width: 1023px) 230vw, 110vw"
               placeholder="blur"
-              className="hero-image object-cover object-[30%_50%] lg:object-[50%_38%]"
+              className="hero-image object-cover object-[49%_35%] lg:object-[49%_0%]"
             />
           </div>
-          <div className="absolute inset-0 bg-linear-to-t from-ivory via-ivory/0 via-30% lg:bg-linear-to-l lg:from-ivory/70 lg:via-ivory/25 lg:via-45% lg:to-transparent lg:to-65%" />
-          <div className="absolute inset-x-0 bottom-0 hidden h-1/3 bg-linear-to-t from-ivory/85 to-transparent lg:block" />
+          <div className="absolute inset-0 bg-linear-to-t from-ivory via-ivory/0 via-30% lg:hidden" />
+          <div className="absolute inset-x-0 bottom-0 hidden h-1/6 bg-linear-to-t from-ivory/85 to-transparent lg:block" />
         </div>
       </div>
 
